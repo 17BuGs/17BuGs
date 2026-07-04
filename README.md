@@ -10,12 +10,10 @@
     <td width="45%" valign="top" style="border: none; background: transparent; padding-right: 20px;">
 
 ### 🧠 Research Interests & Focus
-* **👀 Computer Vision**
+* **🙈 Computer Vision**
 * **🛞 Autonomous Driving**
-* **🌌 3D Point Cloud Perception**
-    * *3D Object Detection*;
-    * *Semantic Segmentation*;
-    * *Frame Interpolation*.
+* **🌌 Point Cloud Perception**
+* **🎞️ Video Understanding**
 
 ---
 
