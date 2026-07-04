@@ -9,7 +9,7 @@
   <tr style="border: none; background: transparent;">
     <td width="45%" valign="top" style="border: none; background: transparent; padding-right: 20px;">
 
-### 🧠 Research Interests & Focus
+### 👀 Research Interests & Focus
 * **🙈 Computer Vision**
 * **🛞 Autonomous Driving**
 * **🌌 Point Cloud Perception**
