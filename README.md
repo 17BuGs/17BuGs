@@ -1,21 +1,9 @@
 # Hi, I'm @17BuGs (Feng Wu) 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=41B883&center=true&vCenter=true&width=500&lines=Master+Student+%40+UESTC;Computer+Vision;Autonomous+Driving" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=41B883&center=true&vCenter=true&width=500&lines=Computer+Vision;Autonomous+Driving;Video+Understanding" alt="Typing SVG" />
 </p>
 
-<!---
-### 🔍 Overview
-
-```json
-{
-  "name": "Feng Wu",
-  "alias": "17BuGs",
-  "location": "UESTC, Chengdu, China",
-  "hobbies": ["Fixing 17 BuGs 🐛"]
-}
-```
---->
 
 <table border="0" frame="void" rules="none" cellpadding="0" cellspacing="0" style="border-style: hidden !important; border-collapse: collapse; background: transparent;">
   <tr style="border: none; background: transparent;">
