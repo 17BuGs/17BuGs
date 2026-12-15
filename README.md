@@ -25,13 +25,13 @@
     </td>
     <td width="55%" valign="center" align="center" style="border: none; background: transparent;">
       <a href="https://github.com/17BuGs">
-        <img src="https://streak-stats.demolab.com/?user=17BuGs&hide_border=true&border_radius=10&background=135,F0F5FF,F5F0FF,ECFDF5&ring=8B5CF6&fire=10B981&currStreakNum=6366F1&currStreakLabel=8B5CF6&sideNums=6366F1&sideLabels=475569&dates=64748B&stroke=DDD6FE"
+        <img src="https://streak-stats.demolab.com/?user=17BuGs&hide_border=true&border_radius=10&background=135,F8FAFF,FBF9FF,F7FDFB&ring=8B5CF6&fire=10B981&currStreakNum=6366F1&currStreakLabel=8B5CF6&sideNums=6366F1&sideLabels=475569&dates=64748B&stroke=DDD6FE"
              alt="GitHub Streak"
              height="156"
              style="display: block; margin-left: auto;" />
       </a>
       <a href="https://github.com/17BuGs">
-        <img src="https://github-stats-extended.vercel.app/api?username=17BuGs&count_private=true&show_icons=true&hide=issues&hide_border=true&border_radius=10&bg_color=135,F0F5FF,F5F0FF,ECFDF5&title_color=6366F1&icon_color=10B981&text_color=475569&ring_color=8B5CF6"
+        <img src="https://github-stats-extended.vercel.app/api?username=17BuGs&count_private=true&show_icons=true&hide=issues&hide_border=true&border_radius=10&bg_color=135,F8FAFF,FBF9FF,F7FDFB&title_color=6366F1&icon_color=10B981&text_color=475569&ring_color=8B5CF6"
              alt="GitHub Readme Stats"
              height="156"
              style="margin-bottom: 12px; display: block; margin-left: auto;" />
