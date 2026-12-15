@@ -31,7 +31,7 @@
              style="display: block; margin-left: auto;" />
       </a>
       <a href="https://github.com/17BuGs">
-        <img src="https://github-stats-extended.vercel.app/api?username=17BuGs&count_private=true&show_icons=true&hide=issues&hide_border=true&border_radius=10&bg_color=135,F8FAFF,FBF9FF,F7FDFB&title_color=6366F1&icon_color=10B981&text_color=475569&ring_color=8B5CF6"
+        <img src="https://github-stats-extended.vercel.app/api?username=17BuGs&count_private=true&show_icons=true&hide=issues&hide_border=true&border_radius=10&bg_color=00000000&title_color=6366F1&icon_color=10B981&text_color=475569&ring_color=8B5CF6"
              alt="GitHub Readme Stats"
              height="156"
              style="margin-bottom: 12px; display: block; margin-left: auto;" />
