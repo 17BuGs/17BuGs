@@ -5,12 +5,12 @@
 </p>
 
 <a href="https://github.com/17BuGs">
-  <img align="right" width="52%" height="160"
+  <img align="right" width="58%" height="160"
        src="https://streak-stats.demolab.com/?user=17BuGs&hide_border=true&border_radius=10&background=135,F8FAFF,FBF9FF,F7FDFB&ring=8B5CF6&fire=10B981&currStreakNum=6366F1&currStreakLabel=8B5CF6&sideNums=6366F1&sideLabels=475569&dates=64748B&stroke=DDD6FE"
        alt="GitHub Streak" />
 </a>
 <a href="https://github.com/17BuGs">
-  <img align="right" width="52%" height="145"
+  <img align="right" width="58%" height="145"
        src="https://github-stats-extended.vercel.app/api?username=17BuGs&count_private=true&show_icons=true&hide=issues&hide_border=true&bg_color=00000000&title_color=6366F1&icon_color=10B981&text_color=475569&ring_color=8B5CF6"
        alt="GitHub Readme Stats" />
 </a>
