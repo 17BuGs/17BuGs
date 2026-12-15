@@ -23,6 +23,7 @@
 
     </td>
     <td width="55%" valign="middle" align="center" style="border: none; background: transparent;">
+      <br />
       <a href="https://github.com/17BuGs">
         <img height="150"
              src="https://streak-stats.demolab.com/?user=17BuGs&hide_border=true&border_radius=10&background=135,F8FAFF,FBF9FF,F7FDFB&ring=8B5CF6&fire=10B981&currStreakNum=6366F1&currStreakLabel=8B5CF6&sideNums=6366F1&sideLabels=475569&dates=64748B&stroke=DDD6FE"
@@ -30,7 +31,7 @@
       </a>
       <br />
       <a href="https://github.com/17BuGs">
-        <img height="140"
+        <img height="165"
              src="https://github-stats-extended.vercel.app/api?username=17BuGs&count_private=true&show_icons=true&hide=issues&hide_border=true&bg_color=00000000&title_color=6366F1&icon_color=10B981&text_color=475569&ring_color=8B5CF6"
              alt="GitHub Readme Stats" />
       </a>
