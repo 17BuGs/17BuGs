@@ -15,16 +15,20 @@
        alt="GitHub Readme Stats" />
 </a>
 
-### &emsp;👀 Research Interests & Focus
+<h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👀 Research Interests & Focus</h3>
 
-&emsp;&emsp;• **🙈 Computer Vision**  
-&emsp;&emsp;• **🛞 Autonomous Driving**  
-&emsp;&emsp;• **🌌 Point Cloud Perception**  
-&emsp;&emsp;• **🎞️ Video Understanding**
+<p>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• <b>🙈 Computer Vision</b><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• <b>🛞 Autonomous Driving</b><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• <b>🌌 Point Cloud Perception</b><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• <b>🎞️ Video Understanding</b>
+</p>
 
-### &emsp;🌐 Connect with Me
+<h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌐 Connect with Me</h3>
 
-&emsp;&emsp;• **📧 Email:** [17bugs.elaina@gmail.com](mailto:17bugs.elaina@gmail.com)  
-&emsp;&emsp;• **🎓 [Google Scholar](https://scholar.google.com/citations?user=iU13ZmwAAAAJ)** &nbsp;&nbsp; **🏠 [Homepage](https://17bugs.github.io/)**
+<p>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• <b>📧 Email:</b> <a href="mailto:17bugs.elaina@gmail.com">17bugs.elaina@gmail.com</a><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• <b>🎓 <a href="https://scholar.google.com/citations?user=iU13ZmwAAAAJ">Google Scholar</a></b> &nbsp;&nbsp; <b>🏠 <a href="https://17bugs.github.io/">Homepage</a></b>
+</p>
 
 <br clear="all" />
