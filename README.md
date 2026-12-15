@@ -4,9 +4,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=500&height=32&lines=Computer+Vision;Autonomous+Driving;Video+Understanding" alt="Typing SVG" />
 </h2>
 
-<table border="0" frame="void" rules="none" cellpadding="0" cellspacing="0" style="border-style: hidden !important; border-collapse: collapse; background: transparent;">
+<table align="center" border="0" frame="void" rules="none" cellpadding="0" cellspacing="0" style="border-style: hidden !important; border-collapse: collapse; background: transparent;">
   <tr style="border: none; background: transparent;">
-    <td width="45%" valign="middle" style="border: none; background: transparent;">
+    <td width="45%" valign="middle" align="left" style="border: none; background: transparent;">
 
 ### 👀 Research Interests & Focus
 
