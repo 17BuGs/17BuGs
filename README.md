@@ -28,7 +28,10 @@
           <img src="https://github-readme-streak-stats.herokuapp.com/?user=17BuGs&theme=vue&hide_border=true" alt="GitHub Streak" height="156" style="display: block; margin-left: auto;" />
       </a>
       <a href="https://github.com/17BuGs">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=17BuGs&theme=vue&count_private=true&show_icons=true&hide=issues" alt="github readme stats" height="156" style="margin-bottom: 12px; display: block; margin-left: auto;" />
+        <img src="https://github-stats-extended.vercel.app/api?username=17BuGs&theme=vue&count_private=true&show_icons=true&hide=issues"
+             alt="github readme stats"
+             height="156"
+             style="margin-bottom: 12px; display: block; margin-left: auto;" />
       </a>
       </td>
   </tr>
